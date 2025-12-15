@@ -106,7 +106,7 @@ module postgresServer './core/database/postgresql/flexibleserver.bicep' = {
     storage: {
       storageSizeGB: 32
     }
-    version: '13'
+    version: '17'
     allowAllIPsFirewall: true
     administratorLogin: postgresUser
     administratorLoginPassword: pgPassword
